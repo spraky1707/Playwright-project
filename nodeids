@@ -1,0 +1,5 @@
+[
+  "test_drag_drop_slider.py::test_drag_drop_slider[chromium]",
+  "test_input_form.py::test_input_form[chromium]",
+  "test_simple_form.py::test_simple_form[chromium]"
+]
